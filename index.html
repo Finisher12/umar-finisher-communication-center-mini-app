@@ -2,40 +2,85 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Umar Finisher Communication Center</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umar Finisher Movies</title>
+
 <style>
+
 body{
+margin:0;
 font-family:Arial,sans-serif;
-background:#0f172a;
+background:linear-gradient(135deg,#000428,#004e92);
 color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.card{
+width:90%;
+max-width:400px;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:20px;
+backdrop-filter:blur(10px);
 text-align:center;
-padding:40px;
 }
-img{
-width:120px;
-border-radius:50%;
+
+.logo{
+font-size:70px;
+animation:move 2s infinite;
 }
-a{
+
+@keyframes move{
+50%{
+transform:scale(1.1);
+}
+}
+
+.btn{
 display:block;
-margin:15px;
+margin-top:15px;
 padding:15px;
-background:#22c55e;
-color:white;
-text-decoration:none;
 border-radius:10px;
-font-size:18px;
+text-decoration:none;
+font-weight:bold;
+color:white;
 }
+
+.join{
+background:#229ED9;
+}
+
+.share{
+background:#25D366;
+}
+
 </style>
 </head>
+
 <body>
 
-<h1>Umar Finisher Communication Center</h1>
+<div class="card">
 
-<p>Welcome to our Telegram Mini App</p>
+<div class="logo">🎬</div>
 
-<a href="https://t.me/Umarfinishermovies">📢 Join Telegram Channel</a>
+<h1>Umar Finisher Movies</h1>
 
-<a href="https://t.me/umarfinishermoviesbot">🤖 Open Telegram Bot</a>
+<p>Official Telegram Mini App</p>
+
+<a class="btn join"
+href="https://t.me/Umarfinishermovies">
+📥 Join Channel
+</a>
+
+<a class="btn share"
+href="https://t.me/share/url?url=https://t.me/Umarfinishermovies">
+📤 Share Channel
+</a>
+
+</div>
 
 </body>
 </html>
